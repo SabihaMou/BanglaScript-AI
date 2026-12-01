@@ -1,0 +1,50 @@
+{
+  "pohela-boishakh": {
+    "src": "/culture/pohela-boishakh.jpg",
+    "title": "Mangal Shobhajatra in Dhaka.jpg",
+    "artist": "Abidhasan00",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangal_Shobhajatra_in_Dhaka.jpg"
+  },
+  "language-movement": {
+    "src": "/culture/language-movement.jpg",
+    "title": "Central Shaheed Minar, Dhaka, Bangladesh.jpg",
+    "artist": "Tanvir Rahat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_Shaheed_Minar,_Dhaka,_Bangladesh.jpg"
+  },
+  "nakshi-kantha": {
+    "src": "/culture/nakshi-kantha.jpg",
+    "title": "Nakshi kantha (Flower motif).JPG",
+    "artist": "A junaid alam khan (talk)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nakshi_kantha_(Flower_motif).JPG"
+  },
+  "rickshaw-art": {
+    "src": "/culture/rickshaw-art.jpg",
+    "title": "Hand-painted rickshaw art 03.jpg",
+    "artist": "Salma Akter Choity",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand-painted_rickshaw_art_03.jpg"
+  },
+  "alpana": {
+    "src": "/culture/alpana.jpg",
+    "title": "Alpana designs near Central Shaheed Minar Dhaka 2021-02-20 (PID-0030876).jpg",
+    "artist": "Press Information Department",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Alpana_designs_near_Central_Shaheed_Minar_Dhaka_2021-02-20_(PID-0030876).jpg"
+  },
+  "baul-music": {
+    "src": "/culture/baul-music.jpg",
+    "title": "Baul singer and musicians on stage at Bangla WikiConference 2026 (DSC07406).jpg",
+    "artist": "Wikimedia Bangladesh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baul_singer_and_musicians_on_stage_at_Bangla_WikiConference_2026_(DSC07406).jpg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.8571084554950182,
+  "macro_f1": 0.8568277490873131,
+  "classes": 84,
+  "total_images": 166105,
+  "train_count": 132884,
+  "test_count": 33221,
+  "epochs": 10,
+  "batch_size": 32,
+  "device": "cpu",
+  "split": "stratified image-level random; not writer-independent",
+  "mapping_status": "numeric class IDs; Bengali Unicode mapping unverified"
+}

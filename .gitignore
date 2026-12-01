@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+frontend/dist/
+data/
+models/*.joblib
+artifacts/*.json
+labels.verified.json
+.env
+
+!artifacts/cnn_metrics_84.json
+*.bak
+deployment_check.txt
